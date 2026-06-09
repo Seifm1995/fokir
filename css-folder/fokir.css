@@ -1,0 +1,725 @@
+/* start hero section */
+body {
+  margin: 0px;
+}
+
+.hero-section {
+  background-image: url(../Route_images_4/slider-02.jpg);
+  height: 100vh;
+  background-size: cover;
+  overflow: auto;
+  background-position: center;
+}
+
+.hero-section .black {
+  background-color: rgba(0, 0, 0, 0.738);
+  height: 100%;
+  background-size: cover;
+}
+
+.logo {
+  position: absolute;
+  left: 200px;
+  text-decoration: underline;
+  font-size: 30;
+  color: #ff305b;
+  font-family: "Roboto", sans-serif;
+}
+
+.content-one {
+  text-align: center;
+  position: absolute;
+  top: 280px;
+  left: 580px;
+  color: white;
+}
+
+.hero-section .content-one .hello {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 25;
+  font-weight: 500;
+  margin: 0px;
+}
+
+h1 {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 70;
+  text-transform: uppercase;
+  margin: 0px;
+  color: #ff305b;
+}
+
+.hero-section .content-one .professional {
+  font-family: "Source Sans 3", sans-serif;
+  text-transform: capitalize;
+  font-size: 25;
+  font-weight: 300;
+  margin: 0px;
+}
+
+/* start hero section */
+/* $$$$$$$$$$$$$$$$$$$$$$$ */
+/* start hello section */
+
+.hello-section {
+  margin: auto;
+  width: 90%;
+}
+
+.hello-section .image-one {
+  float: left;
+  margin: 100px 50px 100px 200px;
+}
+
+.hello-section .image-one .border {
+  border-radius: 10px;
+  border: 8px solid #555555;
+}
+
+.hello-section .image-one .border .happy-man {
+  position: relative;
+  left: 20px;
+  top: 20px;
+  overflow: hidden;
+}
+
+.hello-section .image-one .border .happy-man img {
+  border-radius: 10px;
+}
+
+.hello-section .image-one .border .happy-man .layer {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  position: absolute;
+  top: 100%;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transition: all 0.5s;
+  opacity: 0;
+}
+
+.hello-section .image-one .border .happy-man:hover .layer {
+  top: 0;
+  opacity: 1;
+}
+
+.hello-section .image-one .border .happy-man .layer .h-m-icons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hello-section .image-one .border .happy-man .layer .h-m-icons i {
+  color: white;
+  padding: 0 6px;
+  transition: color 0.4s;
+}
+
+.hello-section .image-one .border .happy-man .layer .h-m-icons i:hover {
+  color: #ff305b;
+}
+
+.hello-section .content {
+  float: left;
+  margin: 100px 10px 100px 50px;
+}
+
+.hello-section .content h2 {
+  text-transform: uppercase;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 35;
+  font-weight: 600;
+  position: relative;
+  left: 15px;
+  margin-top: 0;
+}
+
+.hello-section .content h2::before {
+  content: "";
+  width: 4px;
+  height: 25px;
+  background-color: #ff305b;
+  position: absolute;
+  top: 12px;
+  left: -15px;
+}
+
+.hello-section .content .text {
+  font-family: "Roboto", sans-serif;
+}
+
+.hello-section .content .text p {
+  color: #555555;
+  border-bottom: 1px black dashed;
+  margin: 0;
+}
+
+.hello-section .content .text span {
+  color: #555555;
+}
+
+.hello-section .content .text a {
+  text-decoration: none;
+  color: #7e7e7e;
+}
+
+.first-ul {
+  float: left;
+  list-style: none;
+  padding-left: 0;
+}
+
+.second-ul {
+  float: left;
+  list-style: none;
+  padding-left: 80px;
+}
+
+.first-ul li {
+  padding: 5px 0 5px 0;
+}
+
+.second-ul li {
+  padding: 5px 0 5px 0;
+}
+
+.content .text .buttons button {
+  background-color: #ff305b;
+  color: white;
+  padding: 20px;
+  border: none;
+  border-radius: 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 15;
+  cursor: pointer;
+}
+
+.content .text .buttons .left-btn {
+  margin-right: 20px;
+}
+
+.hello-section .clear {
+  clear: both;
+}
+
+/* end hello section */
+/* $$$$$$$$$$$$$$$$$$$$$$$ */
+/* start Our Services section */
+
+.our-services-section {
+  background-color: #f1f1f1;
+  text-align: center;
+}
+
+.our-services-section h2 {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 40px;
+  color: #333333;
+  padding-top: 100px;
+  position: relative;
+}
+
+.our-services-section h2::after {
+  content: "";
+  width: 80px;
+  height: 9px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -23px;
+  left: 720px;
+  border-left: none;
+  border-right: none;
+}
+
+.our-services-section h2::before {
+  content: "";
+  width: 170px;
+  height: 10px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -28px;
+  left: 675px;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+
+.our-services-section .text-two {
+  display: flex;
+  gap: 100px;
+  padding: 100px;
+}
+
+.our-services-section .text-two i {
+  color: #ff305b;
+  font-size: 30;
+}
+
+.our-services-section .text-two h3 {
+  font-family: "Source Sans 3", sans-serif;
+  color: #333333;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.our-services-section .text-two p {
+  font-family: "Roboto", sans-serif;
+  color: #555555;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* end Our Services section */
+/* $$$$$$$$$$$$$$$$$$$$$$$$ */
+/* start Our Portfolio section */
+
+.Our-Portfolio-section {
+  margin: auto;
+  width: 80%;
+}
+
+.Our-Portfolio-section h2 {
+  text-align: center;
+  margin-top: 20px;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 40px;
+  color: #333333;
+  padding-top: 100px;
+  position: relative;
+}
+
+.Our-Portfolio-section h2::after {
+  content: "";
+  width: 80px;
+  height: 9px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -23px;
+  left: 570px;
+  border-left: none;
+  border-right: none;
+}
+
+.Our-Portfolio-section h2::before {
+  content: "";
+  width: 170px;
+  height: 10px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -28px;
+  left: 525px;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+
+.Our-Portfolio-section .buttons-2 {
+  text-align: center;
+}
+
+.Our-Portfolio-section .buttons-2 button {
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+  background-color: white;
+  margin: 50px 0;
+  font-family: "Roboto", sans-serif;
+  color: #333333;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.Our-Portfolio-section .buttons-2 button:hover {
+  color: #ff305b;
+}
+
+.Our-Portfolio-section .images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.Our-Portfolio-section .images > div {
+  position: relative;
+  width: calc(33% - 30px);
+  margin: 15px;
+}
+
+.Our-Portfolio-section .images > div > img {
+  width: 100%;
+}
+
+.Our-Portfolio-section .images > div > .layer-2 {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.Our-Portfolio-section .images > div > .layer-2 i {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  color: #ff305b;
+}
+
+.Our-Portfolio-section .images > div > .layer-2:hover {
+  opacity: 1;
+}
+
+/* end Our Portfolio section */
+/* $$$$$$$$$$$$$$$$$$$$$$$$$ */
+/* start Rate section */
+
+.rate-section {
+  background-color: #f1f1f1;
+}
+
+.rate-section .rate-m {
+  padding: 100px;
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+}
+
+.rate-section .rate-m > div i {
+  color: #ff305b;
+  font-size: 25;
+}
+
+.rate-section .rate-m > div h2 {
+  font-family: "Source Sans 3", sans-serif;
+  color: #333333;
+  font-size: 26px;
+  font-weight: 800;
+  margin-block: 10px;
+}
+
+.rate-section .rate-m > div p {
+  font-family: "Source Sans 3", sans-serif;
+  color: #555555;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* end Rate section */
+/* $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ */
+/* start Client's Feedback section */
+
+.Feedback-section {
+  padding-bottom: 80px;
+}
+
+.Feedback-section h2 {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 40px;
+  color: #333333;
+  font-weight: 800;
+  text-align: center;
+  margin-top: 100px;
+  position: relative;
+}
+
+.Feedback-section h2::after {
+  content: "";
+  width: 80px;
+  height: 9px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -23px;
+  left: 720px;
+  border-left: none;
+  border-right: none;
+}
+
+.Feedback-section h2::before {
+  content: "";
+  width: 170px;
+  height: 10px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -28px;
+  left: 675px;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+
+.Feedback-section .container {
+  position: relative;
+  background-color: #f1f1f1;
+  padding: 30px 70px 60px;
+  margin: 60px 370px;
+  overflow: hidden;
+  border-radius: 10px;
+  display: flex;
+}
+
+.Feedback-section .container .back {
+  position: absolute;
+  top: -230px;
+  left: -70px;
+  background-color: #ff305b;
+  width: 200px;
+  height: 500px;
+  transform: rotate(45deg);
+}
+
+.Feedback-section .container .sad-man img {
+  position: relative;
+  border-radius: 50%;
+  width: 110px;
+  top: 20px;
+  left: -30px;
+}
+
+.Feedback-section .container .sad-text h3 {
+  color: #333333;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  margin-block: 10px;
+}
+
+.Feedback-section .container .sad-text a {
+  text-decoration: none;
+  color: #777777;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.Feedback-section .container .sad-text p {
+  color: #555555;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: italic;
+  padding-bottom: 10px;
+}
+
+.Feedback-section .container .sad-text i {
+  color: #f1c30d;
+}
+
+/* end Client's Feedback section */
+/* $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ */
+/* start Our Blog section */
+
+.our-blog-section {
+  background-color: #f1f1f1;
+}
+
+.our-blog-section h2 {
+  font-family: "Source Sans 3", sans-serif;
+  color: #333333;
+  font-size: 40px;
+  font-weight: 800;
+  text-align: center;
+  padding-top: 100px;
+  position: relative;
+}
+
+.our-blog-section h2::after {
+  content: "";
+  width: 80px;
+  height: 9px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -23px;
+  left: 720px;
+  border-left: none;
+  border-right: none;
+}
+
+.our-blog-section h2::before {
+  content: "";
+  width: 170px;
+  height: 10px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -28px;
+  left: 675px;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+
+.our-blog-section .contents {
+  padding: 0 120px 100px 120px;
+  margin-block: 70px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.our-blog-section .contents > div {
+  background-color: white;
+  width: 28%;
+  height: 450px;
+}
+
+.our-blog-section .contents > div img {
+  width: 100%;
+}
+
+.our-blog-section .contents .text-z {
+  padding: 20px;
+}
+
+.our-blog-section .contents .text-z p {
+  color: #555555;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.our-blog-section .contents .text-z h3 {
+  color: black;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  margin-block: 0px;
+}
+
+.our-blog-section .contents .text-z a {
+  text-decoration: none;
+  color: black;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 350;
+}
+
+/* end Our Blog section */
+/* $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ */
+/* start Contect Us section */
+
+.contect-us-section h2 {
+  text-align: center;
+  color: #333333;
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  position: relative;
+}
+
+.contect-us-section h2::after {
+  content: "";
+  width: 80px;
+  height: 9px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -23px;
+  left: 720px;
+  border-left: none;
+  border-right: none;
+}
+
+.contect-us-section h2::before {
+  content: "";
+  width: 170px;
+  height: 10px;
+  border: 1px solid #ff305b;
+  position: absolute;
+  bottom: -28px;
+  left: 675px;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+}
+
+.contect-us-section form {
+  margin-top: 60px;
+  text-align: center;
+  width: 70%;
+  position: relative;
+  left: 15%;
+  padding-bottom: 100px;
+}
+
+.contect-us-section form input {
+  border: 1px solid rgb(98, 98, 98);
+  border-radius: 5px;
+  height: 40px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.contect-us-section form .first-input input {
+  margin: 14px;
+  width: 35%;
+}
+
+.contect-us-section form .second-input input{
+  width: 73%;
+  margin: 10px;
+}
+
+.contect-us-section form .third-input textarea{
+  border-radius: 5px;
+  width: 73%;
+  height: 100px;
+  margin: 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.contect-us-section form .fourth-input button{
+  background-color: #ff305b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 150px;
+  height: 40px;
+  position: relative;
+  left: -312px;
+  margin-top: 10px;
+  font-family: "Roboto", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* end Contect Us section */
+/* $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ */
+/* start footer section */
+
+.footer{
+  background-color: #333333;
+  text-align: center;
+  padding: 50px;
+}
+
+.footer .footer-icons i{
+  color: white;
+  padding: 0 8px;
+  transition: color 0.4s;
+}
+
+.footer .footer-icons i:hover{
+  color: #ff305b
+}
+
+.footer p{
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.footer p a{
+  color: #FF305B;
+  text-decoration: none;
+}
+
+/* end footer section */
+/* $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ */
+       /* $$$$$$$$$$$$$$$$$$$ the end $$$$$$$$$$$$$$$$$$ */
